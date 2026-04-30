@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- The sticky-top class keeps the entire header fixed at the top -->
+    <header class="sticky-top shadow">
+        <div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
+            <div class="bg-dark p-4">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#faqs">FAQs</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <nav class="navbar navbar-dark bg-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <span class="navbar-brand mb-0 h1">DinoWorld</span>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home">
+        <!-- 
+        min-vh-100: sets height to 100% of the viewport 
+        d-flex: enables flexbox
+        justify-content-center & align-items-center: centers the button 
+        -->
+        <div class="hero-page min-vh-100 d-flex justify-content-center align-items-center">
+            <a id="hello-btn" class="btn btn-primary btn-lg" href="#about" role="button">
+                Hello
+            </a>
+        </div>
+    </section>
+
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Dinosaur Species</h2>
+            <div class="row g-4 justify-content-center">
+                
+                <!-- Card 1: T-Rex -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card shadow-sm" style="width: 18rem;">
+                        <img src="./assets/t-rex.jpg" class="card-img-top" alt="Tyrannosaurus Rex">
+                        <div class="card-body">
+                            <h5 class="card-title">Tyrannosaurus Rex</h5>
+                            <p class="card-text">The "King of Tyrant Lizards," known for its massive skull and powerful bite. It lived during the late Cretaceous period.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#trexModal">
+                                Learn More
+                            </button>                        
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Triceratops -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card shadow-sm" style="width: 18rem;">
+                        <img src="./assets/triceratops.jpg" class="card-img-top" alt="Triceratops">
+                        <div class="card-body">
+                            <h5 class="card-title">Triceratops</h5>
+                            <p class="card-text">Recognizable by its three horns and large bony frill, this herbivore was a formidable opponent for predators.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#triModal">
+                                Learn More
+                            </button>  
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Velociraptor -->
+                <div class="col-md-4 d-flex justify-content-center">
+                    <div class="card shadow-sm" style="width: 18rem;">
+                        <img src="./assets/velociraptor.jpg" class="card-img-top" alt="Velociraptor">
+                        <div class="card-body">
+                            <h5 class="card-title">Velociraptor</h5>
+                            <p class="card-text">A small but swift and intelligent predator. Unlike in the movies, real Velociraptors were roughly the size of a turkey.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#veloModal">
+                                Learn More
+                            </button>                          
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="faqs" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+            <div class="accordion shadow-sm" id="dinoAccordion">
+                
+                <!-- Question 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What should I feed my new T-Rex?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#dinoAccordion">
+                        <div class="accordion-body">
+                            T-Rexes are strict carnivores. We recommend high-quality, prehistoric-grade meat. Keep small pets and neighbors at a safe distance during feeding times.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Are Triceratops good with children?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#dinoAccordion">
+                        <div class="accordion-body">
+                            Generally, yes! Triceratops are gentle giants, though their horns can be a bit of a hazard during playtime. Always supervise interactions.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            How much space does a Velociraptor need?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#dinoAccordion">
+                        <div class="accordion-body">
+                            Velociraptors are very active and intelligent. They require a large, fenced outdoor area (at least 2 acres) with plenty of enrichment to keep them from escaping.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+ <div class="modal fade" id="trexModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <!-- Start Form -->
+            <form class="needs-validation" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title">Adopt a T-Rex</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                
+                <div class="modal-body">
+                    <!-- Name Field -->
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                        <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div class="mb-3">
+                        <label class="form-label">Email address</label>
+                        <input type="email" class="form-control" required>
+                        <div class="invalid-feedback">Please enter a valid email.</div>
+                    </div>
+
+                    <!-- Message Field (min 20 chars) -->
+                    <div class="mb-3">
+                        <label class="form-label">Why do you want a T-Rex?</label>
+                        <textarea class="form-control" minlength="20" rows="3" required></textarea>
+                        <div class="invalid-feedback">Message must be at least 20 characters.</div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-sm modal-dialog-centered">
+            <div class="modal-content border-success">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="confirmModalLabel">Success!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-check-circle-fill text-success" style="font-size: 2rem;"></i>
+                    </div>
+                    <p>Congratulations! Your adoption request has been received. We will contact you shortly.</p>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Awesome!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <!-- Column 1: Brand/About -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase fw-bold">DinoWorld</h5>
+                <p class="small text-secondary">
+                    Bringing the Jurassic era to your backyard. Adopt a prehistoric friend today and start your own adventure.
+                </p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-uppercase fw-bold">Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-secondary text-decoration-none">Home</a></li>
+                    <li><a href="#about" class="text-secondary text-decoration-none">Dinosaur Species</a></li>
+                    <li><a href="#faqs" class="text-secondary text-decoration-none">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Social Media -->
+            <div class="col-md-4 mb-4 text-md-end">
+                <h5 class="text-uppercase fw-bold">Follow Us</h5>
+                <div class="d-flex justify-content-md-end gap-3">
+                    <a href="#" class="text-light fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light fs-4"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-secondary">
+
+        <!-- Copyright -->
+        <div class="row pt-2">
+            <div class="col text-center">
+                <p class="small text-secondary mb-0">
+                    &copy; 2024 DinoWorld Inc. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://jsdelivr.net"></script>
+    <script src="script.js"></script>
+</body>
+</html>

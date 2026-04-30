@@ -1,0 +1,26 @@
+:root {
+    --bs-primary: #2d5a27; /* Your custom color variable */
+    --bs-primary-rgb: 45, 90, 39;
+}
+
+.hero-page {
+    background-image: url('./assets/hero-page.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+html {
+    /* This creates a 'buffer' so the navbar doesn't cover your titles */
+    scroll-padding-top: 80px; 
+    scroll-behavior: smooth;
+}
+
+
+
+/* Update button hover states to match the variable */
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: #1e3d1a;
+}
